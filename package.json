@@ -1,13 +1,14 @@
 {
   "name": "aissistant",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "private": true,
+  "version": "0.0.0",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "pnpm --parallel --filter ./client --filter ./server dev",
+    "db:up": "docker compose up -d --wait",
+    "db:down": "docker compose down",
+    "db:generate": "pnpm --filter @aissistant/server db:generate",
+    "db:migrate": "pnpm --filter @aissistant/server db:migrate",
+    "db:studio": "pnpm --filter @aissistant/server db:studio"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "packageManager": "pnpm@10.15.1"
 }

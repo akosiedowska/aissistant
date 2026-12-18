@@ -1,0 +1,9 @@
+---
+description: Frontend conventions (React, TanStack Router/Query, zustand, shadcn)
+globs: client/**
+alwaysApply: false
+---
+
+Frontend rules are shared with Claude Code and live in the `ai/` folder. Follow:
+
+@ai/frontend.md

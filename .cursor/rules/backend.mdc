@@ -1,0 +1,9 @@
+---
+description: Backend conventions (Fastify, Drizzle, zod, shared schemas)
+globs: server/**,shared/**
+alwaysApply: false
+---
+
+Backend rules are shared with Claude Code and live in the `ai/` folder. Follow:
+
+@ai/backend.md

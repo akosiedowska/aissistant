@@ -1,0 +1,9 @@
+---
+description: Project overview, stack and workflow for aissistant
+alwaysApply: true
+---
+
+Project rules are shared with Claude Code and live in the `ai/` folder. Follow:
+
+@ai/project.md
+@ai/workflow.md
